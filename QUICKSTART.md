@@ -7,7 +7,7 @@
 ```go
 import (
     "context"
-    "ops-git.im30.lan/devops/opsplatform/component-base.git/utils/dnsmanager"
+    "github.com/micro-wq/dnsmanager"
 )
 ```
 

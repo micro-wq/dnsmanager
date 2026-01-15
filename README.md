@@ -27,7 +27,7 @@ DNS Manager 是一个统一的DNS解析管理库,提供了对多个DNS服务提�
 ## 安装
 
 ```bash
-go get ops-git.im30.lan/devops/opsplatform/component-base.git/utils/dnsmanager
+go get github.com/micro-wq/dnsmanager
 ```
 
 ## 快速开始
@@ -42,7 +42,7 @@ import (
     "fmt"
     "log"
     
-    "ops-git.im30.lan/devops/opsplatform/component-base.git/utils/dnsmanager"
+    "github.com/micro-wq/dnsmanager"
 )
 
 func main() {
@@ -87,7 +87,7 @@ import (
     "context"
     "fmt"
     
-    "ops-git.im30.lan/devops/opsplatform/component-base.git/utils/dnsmanager"
+    "github.com/micro-wq/dnsmanager"
 )
 
 func main() {
@@ -564,7 +564,7 @@ import (
     "context"
     "fmt"
     
-    "ops-git.im30.lan/devops/opsplatform/component-base.git/utils/dnsmanager"
+    "github.com/micro-wq/dnsmanager"
 )
 
 // 方法1: 快速验证（使用Google DNS）
@@ -830,7 +830,7 @@ package myprovider
 
 import (
     "context"
-    "ops-git.im30.lan/devops/opsplatform/component-base.git/utils/dnsmanager"
+    "github.com/micro-wq/dnsmanager"
 )
 
 type Provider struct {
@@ -945,7 +945,7 @@ config.RetryInterval = 2 * time.Second
 
 ## License
 
-本项目为内部使用项目。
+本项目为开源项目。
 
 ## 贡献
 

@@ -209,7 +209,7 @@ for server, result := range results {
 ## 🚀 立即使用
 
 ```go
-import "ops-git.im30.lan/devops/opsplatform/component-base.git/utils/dnsmanager"
+import "github.com/micro-wq/dnsmanager"
 
 // 1. 创建记录
 client.CreateRecord(ctx, req)
